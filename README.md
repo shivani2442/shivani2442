@@ -1,6 +1,6 @@
 # Hi, I'm Shivani Patel
 
-I'm pursuing an M.S. in Computer Science at the University of Colorado Boulder. My interests include agentic AI, retrieval-augmented generation, full-stack development, and cloud data systems.
+I'm pursuing an M.S. in Computer Science at the University of Colorado Boulder. My interests include agentic AI, retrieval-augmented generation, full-stack development, cloud data systems, and bias-aware machine learning.
 
 I build multi-step AI workflows and API-driven applications, and work on data pipelines, relational databases, and practical automation.
 
@@ -14,6 +14,15 @@ Three Python notebook workflows built with **LangChain integrations, LangGraph, 
 - Four-agent job outreach workflow for lead normalization, job analysis, email drafting, and structured quality scoring.
 - Financial column profiling and descriptive-statistics reasoning across real and synthetic fundraising data.
 - Offline regression checks for retrieval, graph execution, task interpolation, and structured outputs; live inference requires personal API credentials.
+
+### [Heart Disease FairCare](https://github.com/shivani2442/Heart-Disease-FairCare)
+
+A bias-aware heart disease classification pipeline built with **Python, scikit-learn, AIF360, Flask, Docker, DVC, and GitHub Actions**.
+
+- AIF360 Reweighing across age and sex groups, with training weights passed to Decision Tree, Random Forest, Gradient Boosting, and a hard-voting ensemble.
+- Duplicate removal before a stratified holdout split; the ensemble achieved 75.41% accuracy on 61 held-out records.
+- Flask form and prediction API with validation, saved feature metadata, and 10 regression checks.
+- Docker training and serving, DVC stages, automated project checks, and a manually triggered AWS ECR deployment workflow requiring configured infrastructure.
 
 ### [AetherMart Nexus](https://github.com/shivani2442/AetherMart-Nexus)
 
@@ -54,6 +63,7 @@ A restaurant location exploration project built with **React, Python, Google Map
 **Languages:** JavaScript, TypeScript, Python, SQL, C++, Java  
 **Web:** React, Next.js, Node.js, Express, FastAPI  
 **Data and cloud:** MySQL, MariaDB, MongoDB, AWS, Google Cloud  
+**Machine learning:** scikit-learn, AIF360, Pandas, NumPy  
 **AI and LLM tooling:** LangChain, LangGraph, CrewAI, Groq, Chroma, Sentence Transformers, RAG  
 **Tools:** Git, Docker, GitHub Actions
 
