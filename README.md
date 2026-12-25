@@ -31,6 +31,15 @@ A promotion and coupon management web prototype built with **Next.js, React, and
 - Customer spreadsheet import and Firebase-backed coupon storage.
 - Dynamic analysis screens designed to consume an external market-basket API; the backend is not included.
 
+### [Business Location Optimization Insights](https://github.com/shivani2442/business-location-optimization-insights)
+
+A restaurant location exploration project built with **React, Python, Google Maps, NLTK, and Recharts**.
+
+- Restaurant-category and candidate-area selection, location cards, and map embeds.
+- Standalone review analysis with tokenization, lemmatization, VADER sentiment, and common-term extraction.
+- Review charts for aspect sentiment and popularity data returned by a configured API.
+- Frontend and Python analysis scripts are included; the location-ranking backend is a separate dependency.
+
 ## Technologies
 
 **Languages:** JavaScript, TypeScript, Python, SQL, C++, Java  
