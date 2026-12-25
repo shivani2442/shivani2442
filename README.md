@@ -12,7 +12,7 @@ An EV route planning prototype built with **React, Vite, Express, and MySQL**.
 
 - Account and vehicle APIs with session authentication and ownership checks.
 - Google Maps driving-direction integration and charging-station discovery.
-- Automated API regression tests and documented setup and limitations.
+- Docker Compose and GitHub Actions for builds, API regression tests, and browser smoke tests.
 
 ## Technologies
 
