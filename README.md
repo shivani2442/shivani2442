@@ -1,10 +1,19 @@
 # Hi, I'm Shivani Patel
 
-I'm pursuing an M.S. in Computer Science at the University of Colorado Boulder. My interests include full-stack development, cloud data systems, and applied AI.
+I'm pursuing an M.S. in Computer Science at the University of Colorado Boulder. My interests include agentic AI, retrieval-augmented generation, full-stack development, and cloud data systems.
 
-I build API-driven applications and work on data pipelines, relational databases, and practical automation.
+I build multi-step AI workflows and API-driven applications, and work on data pipelines, relational databases, and practical automation.
 
 ## Featured projects
+
+### [AI Agent Workflow Lab](https://github.com/shivani2442/AI-Agent-Workflow-Lab)
+
+Three Python notebook workflows built with **LangChain integrations, LangGraph, CrewAI, Groq, LLaMA 3.3, and Chroma**.
+
+- Retrieval-augmented fundraising questions over campaign, census, donor, contact-report, and network records.
+- Four-agent job outreach workflow for lead normalization, job analysis, email drafting, and structured quality scoring.
+- Financial column profiling and descriptive-statistics reasoning across real and synthetic fundraising data.
+- Offline regression checks for retrieval, graph execution, task interpolation, and structured outputs; live inference requires personal API credentials.
 
 ### [AetherMart Nexus](https://github.com/shivani2442/AetherMart-Nexus)
 
@@ -45,6 +54,7 @@ A restaurant location exploration project built with **React, Python, Google Map
 **Languages:** JavaScript, TypeScript, Python, SQL, C++, Java  
 **Web:** React, Next.js, Node.js, Express, FastAPI  
 **Data and cloud:** MySQL, MariaDB, MongoDB, AWS, Google Cloud  
+**AI and LLM tooling:** LangChain, LangGraph, CrewAI, Groq, Chroma, Sentence Transformers, RAG  
 **Tools:** Git, Docker, GitHub Actions
 
 ## Connect
