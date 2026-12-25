@@ -6,6 +6,15 @@ I build API-driven applications and work on data pipelines, relational databases
 
 ## Featured projects
 
+### [AetherMart Nexus](https://github.com/shivani2442/AetherMart-Nexus)
+
+An e-commerce data platform built with **MariaDB, Python, MongoDB, and Gemini embeddings**.
+
+- Relational schema, business-logic triggers, reporting warehouse, and role-based access controls.
+- Python ETL and trigger-backed queues for synchronizing customer, product, and review documents to MongoDB.
+- SQL vector search with product/review retrieval, plus three-node Galera configuration examples for AWS EC2.
+- Local setup and 11 integration checks covering data loading, reporting, synchronization, and vector storage/search.
+
 ### [VoltVoyage](https://github.com/shivani2442/VoltVoyage)
 
 An EV route planning prototype built with **React, Vite, Express, and MySQL**.
